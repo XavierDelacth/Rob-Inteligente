@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agente Robô Inteligente</title>
+    <link rel="stylesheet" href="./css/stylle.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Agente Robô Inteligente</h1>
+        
+        <div class="controles">
+            <div class="grupo-controle">
+                <label for="tempoTotal">Tempo total (segundos):</label>
+                <input type="number" id="tempoTotal" value="10" min="1" max="60" step="1">
+            </div>
+            <button id="btnIniciar" onclick="iniciarSimulacao()">Iniciar Simulação</button>
+            <button id="btnReiniciar" onclick="reiniciarSimulacao()">Reiniciar</button>
+        </div>
+
+        <div class="container-grade">
+            <div class="grade" id="grade"></div>
+        </div>
+
+        <div class="estatisticas">
+            <div class="caixa-estatistica">
+                <div class="rotulo-estatistica">Passos</div>
+                <div class="valor-estatistica" id="passos">0</div>
+            </div>
+            <div class="caixa-estatistica" id="caixaTempo">
+                <div class="rotulo-estatistica">Tempo (s)</div>
+                <div class="valor-estatistica" id="cronometro">0.0</div>
+            </div>
+            <div class="caixa-estatistica">
+                <div class="rotulo-estatistica">Status</div>
+                <div class="valor-estatistica" id="status">Pronto</div>
+            </div>
+        </div>
+
+        <div class="informacao">
+             O robô (R) se move aleatoriamente até encontrar um obstáculo (O)<br>
+             Ao encontrar obstáculo, desvia para a direita<br>
+             Define o tempo limite - o contador mostra o tempo passando
+        </div>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
